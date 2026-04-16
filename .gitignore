@@ -1,0 +1,42 @@
+# Keys and certificates — NEVER commit these
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.ppk
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Runtime artifacts
+*.log
+logs/
+backups/
+*.backup
+*.bak
+*.sql
+*.sql.gz
+*.dump
+*.tar.gz
+*.tar
+*.zip
+
+# Editor / OS cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Anything temporary
+tmp/
+temp/
+*.tmp
